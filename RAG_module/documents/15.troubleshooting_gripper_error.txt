@@ -1,0 +1,4 @@
+If gripper fails to close, check actuator voltage.
+Overheating may indicate mechanical obstruction.
+Restart system if calibration error appears.
+Persistent malfunction requires maintenance inspection.

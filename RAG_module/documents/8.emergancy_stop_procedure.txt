@@ -1,0 +1,4 @@
+The emergency stop function immediately halts all robotic movement.
+Emergency stop buttons are located on the base and remote controller.
+After activation, system diagnostics must be performed before restart.
+Repeated emergency stops may indicate sensor malfunction.

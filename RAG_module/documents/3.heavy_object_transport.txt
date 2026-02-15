@@ -1,0 +1,5 @@
+Heavy objects must be lifted within the maximum weight capacity of the robotic gripper.
+The robot should use low center-of-gravity positioning for stability.
+Acceleration should remain gradual to prevent tipping.
+For loads above 20 kilograms, dual-arm support is recommended.
+Balance must be verified before initiating movement.

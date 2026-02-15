@@ -1,0 +1,5 @@
+Robotic systems must maintain battery levels above 20% during operation.
+Low battery warnings trigger reduced-speed mode.
+Charging cycles should not exceed manufacturer specifications.
+Battery overheating requires immediate shutdown.
+Routine inspection of charging ports is recommended.

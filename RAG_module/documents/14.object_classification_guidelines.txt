@@ -1,0 +1,5 @@
+Warehouse objects are classified into fragile, heavy, and hazardous categories.
+Fragile items include glassware, electronics, and ceramics.
+Heavy items exceed 15 kilograms.
+Hazardous items include chemicals, flammable liquids, and toxic materials.
+Classification determines handling protocol.

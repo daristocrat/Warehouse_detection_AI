@@ -1,0 +1,5 @@
+Hazardous materials require strict compliance with safety procedures.
+Before transport, verify hazard classification and containment integrity.
+Robots must activate safety buffer zones and avoid human proximity.
+Temperature-sensitive hazardous items must be monitored continuously.
+Emergency stop systems should be tested prior to movement.

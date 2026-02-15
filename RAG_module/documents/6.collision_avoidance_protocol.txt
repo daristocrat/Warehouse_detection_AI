@@ -1,0 +1,5 @@
+Collision avoidance systems must remain active during all transport operations.
+Sensors should continuously scan for obstacles within a 2-meter radius.
+If an unexpected obstacle is detected, the robot must slow down immediately.
+Emergency braking activates automatically if collision risk exceeds threshold.
+Manual override is permitted only by authorized personnel.

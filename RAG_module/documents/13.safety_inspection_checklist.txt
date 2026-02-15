@@ -1,0 +1,5 @@
+Daily safety inspections include sensor calibration checks.
+Verify camera alignment before object detection tasks.
+Confirm gripper force settings match object category.
+Inspect wheels for mechanical wear.
+Run self-diagnostics before shift start.

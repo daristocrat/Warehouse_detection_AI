@@ -1,0 +1,4 @@
+Hazardous materials must be stored in designated containment zones.
+Flammable items require temperature-controlled environments.
+Corrosive materials must not be placed near sensitive electronics.
+Storage logs should be updated automatically by warehouse system.

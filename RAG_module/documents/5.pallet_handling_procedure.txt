@@ -1,0 +1,5 @@
+Pallets should be aligned symmetrically before lifting.
+Fork positioning must match pallet width specifications.
+The robot must ensure equal weight distribution.
+Avoid tilting pallets during transport.
+Secure the pallet before elevating above 10 centimeters.

@@ -1,0 +1,4 @@
+Load balancing ensures even distribution across robotic lifting arms.
+Uneven loads may cause actuator stress and reduce stability.
+The system calculates weight distribution before movement.
+If imbalance exceeds 10%, adjustment is required.

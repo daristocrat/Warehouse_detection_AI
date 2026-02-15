@@ -1,0 +1,4 @@
+Packages labeled FRAGILE require soft-grip handling.
+Visual detection systems should confirm presence of fragile markings.
+If label confidence is below threshold, manual verification may be required.
+Fragile packages should not be stacked under heavy items.

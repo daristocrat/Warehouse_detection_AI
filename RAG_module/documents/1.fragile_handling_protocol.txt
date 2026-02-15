@@ -1,0 +1,5 @@
+Fragile items must be handled with reduced acceleration and controlled grip force. 
+The robotic arm should activate soft-grip mode when handling fragile packages. 
+Sudden movements, high-speed turns, and abrupt stops must be avoided.
+Shock absorption mechanisms should be enabled before lifting.
+If the item is labeled glass, electronics, or ceramic, double-check stability before transport.

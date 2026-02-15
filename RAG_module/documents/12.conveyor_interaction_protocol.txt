@@ -1,0 +1,4 @@
+When interacting with conveyor belts, robotic arms must synchronize speed.
+Gripper timing must match conveyor movement.
+Objects should be lifted vertically to prevent sliding.
+Emergency stop applies to conveyor and robot simultaneously.

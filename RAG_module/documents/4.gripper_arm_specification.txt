@@ -1,0 +1,5 @@
+The robotic gripper arm has a maximum weight capacity of 25 kilograms.
+Maximum grip force is 120 Newtons.
+Operating temperature range is between 0°C and 45°C.
+Exceeding the weight limit may damage actuators and reduce lifespan.
+Routine calibration should be performed weekly.
