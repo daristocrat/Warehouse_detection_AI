@@ -1,6 +1,19 @@
-.env
+# Python
 venv/
 __pycache__/
 *.pyc
+
+# Secrets
+.env
+
+# Datasets
 data/
 dataset/
+data_classification/
+
+# Models
+model.pth
+
+# Results
+results/
+sample_image.jpg
